@@ -1,0 +1,11 @@
+# Compiled class files
+*.class
+
+# BlueJ files
+*.ctxt
+
+# Log files
+*.log
+
+# VS Code settings (optional, uncomment if you want to ignore them)
+# .vscode/
